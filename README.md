@@ -5,7 +5,7 @@ The front page for my browser games: https://zeffirojoe.github.io/browser-games/
 - [Kitty Scoops](https://zeffirojoe.github.io/kitty-scoops/) ([build](https://github.com/zeffirojoe/kitty-scoops))
 - [Patch & Plate](https://zeffirojoe.github.io/patch-and-plate/) ([build](https://github.com/zeffirojoe/patch-and-plate))
 
-Each game is published from its own repo to its own GitHub Pages address, and this page links there. Publishing a game updates it here too, so nothing in this repo needs to change. The "Updated" dates are read from the live games.
+Each game is published from its own repo to its own GitHub Pages address, and this page links there. Publishing a game updates it here too, so nothing in this repo needs to change. The "Updated" times are read from the live games.
 
 **Adding a game:** publish it to GitHub Pages in its own repo, copy an `<article>` in `index.html`, add a picture to `covers/`, and give it a line of colours at the top of `style.css`.
 
