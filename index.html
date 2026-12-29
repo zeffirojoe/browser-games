@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Browser Games</title>
+<meta name="description" content="Two cosy games to play in your browser: Kitty Scoops and Patch &amp; Plate.">
+<meta property="og:title" content="Browser Games">
+<meta property="og:description" content="Two cosy games to play in your browser: Kitty Scoops and Patch &amp; Plate.">
+<meta property="og:image" content="https://zeffirojoe.github.io/browser-games/covers/patch-and-plate.jpg">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 6h13v20H3z' fill='%23d13f6b'/%3E%3Cpath d='M16 6h13v20H16z' fill='%232b2546'/%3E%3Cpath d='m12 11 9 5-9 5z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Browser Games</h1>
+  <p>Progress is saved in this browser.</p>
+</header>
+<main>
+  <!-- To add a game, copy one <article>, point its link at the game's own address, and give it colours in style.css. -->
+  <article class="kitty">
+    <img src="covers/kitty-scoops.jpg" width="1300" height="1200" alt="A pink stationery shop with a cat-shaped bowl full of animal beads on the counter">
+    <div class="about">
+      <h2>Kitty Scoops</h2>
+      <p>Run a tiny online stationery shop. Scoop the beads, pack the box, ship the order.</p>
+      <div class="go"><a href="/kitty-scoops/" aria-label="Play Kitty Scoops">Play</a><span class="when"></span></div>
+    </div>
+  </article>
+  <article class="patch">
+    <img src="covers/patch-and-plate.jpg" width="1300" height="1200" alt="A busy toy restaurant seen from above, with guests thinking about cake, soup and milkshakes">
+    <div class="about">
+      <h2>Patch &amp; Plate</h2>
+      <p>Run a toy-box restaurant. Hire a crew, decorate, and grow the menu out the back.</p>
+      <div class="go"><a href="/patch-and-plate/" aria-label="Play Patch &amp; Plate">Play</a><span class="when"></span></div>
+    </div>
+  </article>
+</main>
+<script>
+// Each game is published from its own repo. Ask its page when that last happened.
+for (const g of document.querySelectorAll('article')) {
+  fetch(g.querySelector('a').href, { method: 'HEAD', cache: 'no-cache' }).then(r => {
+    const d = new Date(r.headers.get('last-modified') ?? NaN);
+    if (r.ok && !isNaN(d)) g.querySelector('.when').textContent = 'Updated ' + d.toLocaleDateString(undefined, { day: 'numeric', month: 'long', year: 'numeric' });
+  }).catch(() => { /* the date is only a nicety */ });
+}
+</script>
+</body>
+</html>

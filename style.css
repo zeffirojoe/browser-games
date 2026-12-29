@@ -1,0 +1,28 @@
+@font-face { font-family: 'Cherry Bomb One'; src: url(fonts/cherry-bomb-one-latin-400-normal.woff2) format('woff2'); font-display: swap; }
+@font-face { font-family: 'Bagel Fat One'; src: url(fonts/bagel-fat-one-latin-400-normal.woff2) format('woff2'); font-display: swap; }
+@font-face { font-family: 'Gabarito'; src: url(fonts/gabarito-latin-wght-normal.woff2) format('woff2'); font-weight: 400 900; font-display: swap; }
+
+/* Each game brings its own colours and lettering. */
+.kitty { --bg: #ffe6eb; --ink: #5a3b4c; --title: #c93464; --btn: #c93464; --btn-edge: #8d2247; --btn-ink: #fff; --head: 'Cherry Bomb One'; --at: 22% 62%; }
+.patch { --bg: #2b2546; --ink: #e6e1f7; --title: #fff; --btn: #ffc233; --btn-edge: #c1840b; --btn-ink: #2b2546; --head: 'Bagel Fat One'; --at: 45% 45%; }
+
+* { box-sizing: border-box; margin: 0; }
+body { min-height: 100dvh; display: flex; flex-direction: column; background: #fff; color: #2b2546; font: 500 18px/1.4 'Gabarito', system-ui, sans-serif; }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 24px; padding: 14px clamp(20px, 3vw, 44px); }
+header h1 { font-size: 24px; font-weight: 800; line-height: 1.2; }
+header p { font-size: 16px; color: #655e86; }
+
+main { flex: 1; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); }
+article { position: relative; display: flex; flex-direction: column; background: var(--bg); color: var(--ink); overflow: hidden; }
+article img { display: block; flex: 1 1 0; width: 100%; height: 0; min-height: clamp(210px, 34dvh, 460px); object-fit: cover; object-position: var(--at); }
+.about { position: relative; padding: clamp(20px, 2.6vw, 36px) clamp(20px, 3vw, 44px) clamp(28px, 3vw, 44px); }
+h2 { font: 400 clamp(38px, 4.6vw, 68px)/1 var(--head), system-ui, sans-serif; color: var(--title); }
+.about p { max-width: 40ch; margin: 12px 0 22px; text-wrap: pretty; }
+.go { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.go a { font: 400 24px/1 var(--head), system-ui, sans-serif; color: var(--btn-ink); background: var(--btn); text-decoration: none; padding: 14px 36px 16px; border-radius: 18px; box-shadow: 0 5px 0 var(--btn-edge); transition: transform .1s, box-shadow .1s; }
+.go a::after { content: ''; position: absolute; inset: -100vh 0 0; } /* the whole panel opens the game */
+article:hover .go a { transform: translateY(2px); box-shadow: 0 3px 0 var(--btn-edge); }
+article:active .go a { transform: translateY(5px); box-shadow: 0 0 0 var(--btn-edge); }
+.go a:focus-visible { outline: 3px solid var(--title); outline-offset: 5px; }
+.when { font-size: 16px; }
+@media (prefers-reduced-motion: reduce) { .go a { transition: none; } }
