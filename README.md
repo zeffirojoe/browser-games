@@ -2,6 +2,7 @@
 
 The front page for my browser games: https://zeffirojoe.github.io/browser-games/
 
+- [Marmalade Bay](https://zeffirojoe.github.io/marmalade-bay/) ([build](https://github.com/zeffirojoe/marmalade-bay))
 - [Pore Decisions](https://zeffirojoe.github.io/pore-decisions/) ([build](https://github.com/zeffirojoe/pore-decisions))
 - [Moby Rinse](https://zeffirojoe.github.io/moby-rinse/) ([build](https://github.com/zeffirojoe/moby-rinse))
 - [Upside Downtown](https://zeffirojoe.github.io/upside-downtown/) ([build](https://github.com/zeffirojoe/upside-downtown))
@@ -17,4 +18,4 @@ Each game is published from its own repo to its own GitHub Pages address, and th
 
 There is no build step. Pushing to `main` puts changes online.
 
-Fonts: Modak, Cherry Bomb One, Bagel Fat One, Bowlby One, Caprasimo, Bungee, Bricolage Grotesque, Shrikhand and Gabarito, all under the SIL Open Font License (see `fonts/`).
+Fonts: Modak, Cherry Bomb One, Bagel Fat One, Bowlby One, Caprasimo, Bungee, Bricolage Grotesque, Shrikhand, Gabarito and DynaPuff, all under the SIL Open Font License (see `fonts/`).
