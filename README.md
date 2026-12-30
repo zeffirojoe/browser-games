@@ -2,6 +2,7 @@
 
 The front page for my browser games: https://zeffirojoe.github.io/browser-games/
 
+- [John Pork Is Calling](https://zeffirojoe.github.io/john-pork/) ([build](https://github.com/zeffirojoe/john-pork))
 - [Kitty Scoops](https://zeffirojoe.github.io/kitty-scoops/) ([build](https://github.com/zeffirojoe/kitty-scoops))
 - [Patch & Plate](https://zeffirojoe.github.io/patch-and-plate/) ([build](https://github.com/zeffirojoe/patch-and-plate))
 - [One More Bite](https://zeffirojoe.github.io/one-more-bite/) ([build](https://github.com/zeffirojoe/one-more-bite))
@@ -13,4 +14,4 @@ Each game is published from its own repo to its own GitHub Pages address, and th
 
 There is no build step. Pushing to `main` puts changes online.
 
-Fonts: Cherry Bomb One, Bagel Fat One, Bowlby One, Caprasimo and Gabarito, all under the SIL Open Font License (see `fonts/`).
+Fonts: Cherry Bomb One, Bagel Fat One, Bowlby One, Caprasimo, Bricolage Grotesque and Gabarito, all under the SIL Open Font License (see `fonts/`).
