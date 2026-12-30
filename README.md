@@ -5,6 +5,7 @@ The front page for my browser games: https://zeffirojoe.github.io/browser-games/
 - [Kitty Scoops](https://zeffirojoe.github.io/kitty-scoops/) ([build](https://github.com/zeffirojoe/kitty-scoops))
 - [Patch & Plate](https://zeffirojoe.github.io/patch-and-plate/) ([build](https://github.com/zeffirojoe/patch-and-plate))
 - [One More Bite](https://zeffirojoe.github.io/one-more-bite/) ([build](https://github.com/zeffirojoe/one-more-bite))
+- [Just a Sliver](https://zeffirojoe.github.io/just-a-sliver/) ([build](https://github.com/zeffirojoe/just-a-sliver))
 
 Each game is published from its own repo to its own GitHub Pages address, and this page links there. Publishing a game updates it here too, so nothing in this repo needs to change. The "Updated" times are read from the live games.
 
@@ -12,4 +13,4 @@ Each game is published from its own repo to its own GitHub Pages address, and th
 
 There is no build step. Pushing to `main` puts changes online.
 
-Fonts: Cherry Bomb One, Bagel Fat One, Bowlby One and Gabarito, all under the SIL Open Font License (see `fonts/`).
+Fonts: Cherry Bomb One, Bagel Fat One, Bowlby One, Caprasimo and Gabarito, all under the SIL Open Font License (see `fonts/`).
