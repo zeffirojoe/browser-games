@@ -11,11 +11,13 @@
 @font-face { font-family: 'DynaPuff'; src: url(fonts/dynapuff-latin-wght-normal.woff2) format('woff2'); font-weight: 400 700; font-display: swap; }
 @font-face { font-family: 'Gabarito'; src: url(fonts/gabarito-latin-wght-normal.woff2) format('woff2'); font-weight: 400 900; font-display: swap; }
 
+@font-face { font-family: 'Sofia Sans Extra Condensed'; src: url(fonts/sofia-sans-extra-condensed-latin-wght-normal.woff2) format('woff2'); font-weight: 1 1000; font-display: swap; }
 @font-face { font-family: 'Darumadrop One'; src: url(fonts/darumadrop-one-latin-400-normal.woff2) format('woff2'); font-display: swap; }
 @font-face { font-family: 'Bricolage Grotesque'; src: url(fonts/bricolage-grotesque-latin-standard-normal.woff2) format('woff2'); font-weight: 200 800; font-stretch: 75% 100%; font-display: swap; }
 @font-face { font-family: 'Shrikhand'; src: url(fonts/shrikhand-latin-400-normal.woff2) format('woff2'); font-display: swap; }
 
 /* Each game brings its own colours and lettering. */
+.sport { --bg: #1f55e0; --ink: #eaf0ff; --title: #ffe14a; --btn: #ffe14a; --btn-edge: #b08d00; --btn-ink: #15131c; --head: 'Sofia Sans Extra Condensed'; --at: 50% 47%; }
 .capy { --bg: #ffd23f; --ink: #2a2320; --title: #0f4650; --btn: #c9402b; --btn-edge: #7f2212; --btn-ink: #fffdf6; --head: 'Darumadrop One'; --at: 50% 58%; }
 .shuck { --bg: #0e4c68; --ink: #e4f6fb; --title: #ffe2a6; --btn: #ff8a5c; --btn-edge: #a8431c; --btn-ink: #2b1206; --head: 'Rammetto One'; --at: 50% 41%; }
 .biscuits { --bg: #ffe7bd; --ink: #4a2f22; --title: #b5432c; --btn: #c4446a; --btn-edge: #842845; --btn-ink: #ffffff; --head: 'Titan One'; --at: 50% 64%; }
@@ -48,6 +50,7 @@ article img { display: block; flex: 1 1 0; width: 100%; height: 0; min-height: c
 h2 { font: 400 clamp(38px, 4.6vw, 68px)/1 var(--head), system-ui, sans-serif; color: var(--title); }
 .pork h2 { font-weight: 800; font-stretch: 78%; letter-spacing: -.02em; } .pork .go b { font-weight: 750; }
 .bay h2, .bay .go b { font-weight: 700; }
+.sport h2 { font-size: clamp(52px, 6vw, 88px); font-weight: 900; line-height: .88; text-transform: uppercase; } .sport .go b { font-size: 30px; font-weight: 850; }
 .bite h2, .flip h2, .shuck h2, .biscuits h2 { font-size: clamp(34px, 3.35vw, 52px); } /* wide typefaces */
 .cafe h2 { font-size: clamp(52px, 6.2vw, 92px); line-height: .9; padding-bottom: .16em; } .cafe .go b { font-size: 32px; padding: 9px 38px 13px; } /* a small, thin one */
 .about p { max-width: 40ch; margin: 12px 0 22px; text-wrap: pretty; }
