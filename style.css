@@ -1,3 +1,4 @@
+@font-face { font-family: 'Dela Gothic One'; src: url(fonts/dela-gothic-one-latin-400-normal.woff2) format('woff2'); font-display: swap; }
 @font-face { font-family: 'Borel'; src: url(fonts/borel-latin-400-normal.woff2) format('woff2'); font-display: swap; }
 @font-face { font-family: 'Chango'; src: url(fonts/chango-latin-400-normal.woff2) format('woff2'); font-display: swap; }
 @font-face { font-family: 'Rammetto One'; src: url(fonts/rammetto-one-latin-400-normal.woff2) format('woff2'); font-display: swap; }
@@ -19,6 +20,7 @@
 @font-face { font-family: 'Shrikhand'; src: url(fonts/shrikhand-latin-400-normal.woff2) format('woff2'); font-display: swap; }
 
 /* Each game brings its own colours and lettering. */
+.paws { --bg: #d42c16; --ink: #fff4e8; --title: #ffd91f; --btn: #ffd91f; --btn-edge: #a88400; --btn-ink: #1c1417; --head: 'Dela Gothic One'; --at: 50% 58%; }
 .seams { --bg: #c5cdf2; --ink: #15204d; --title: #2742a6; --btn: #ffd84d; --btn-edge: #c29a12; --btn-ink: #15204d; --head: 'Borel'; --at: 50% 3%; }
 .slime { --bg: #cdf436; --ink: #2c0f3a; --title: #2c0f3a; --btn: #d61f72; --btn-edge: #7f0d42; --btn-ink: #ffffff; --head: 'Chango'; --at: 50% 46%; }
 .sport { --bg: #1f55e0; --ink: #eaf0ff; --title: #ffe14a; --btn: #ffe14a; --btn-edge: #b08d00; --btn-ink: #15131c; --head: 'Sofia Sans Extra Condensed'; --at: 50% 47%; }
@@ -55,7 +57,7 @@ h2 { font: 400 clamp(38px, 4.6vw, 68px)/1 var(--head), system-ui, sans-serif; co
 .pork h2 { font-weight: 800; font-stretch: 78%; letter-spacing: -.02em; } .pork .go b { font-weight: 750; }
 .bay h2, .bay .go b { font-weight: 700; }
 .sport h2 { font-size: clamp(52px, 6vw, 88px); font-weight: 900; line-height: .88; text-transform: uppercase; } .sport .go b { font-size: 30px; font-weight: 850; }
-.slime h2, .bite h2, .flip h2, .shuck h2, .biscuits h2 { font-size: clamp(34px, 3.35vw, 52px); } /* wide typefaces */
+.paws h2, .slime h2, .bite h2, .flip h2, .shuck h2, .biscuits h2 { font-size: clamp(34px, 3.35vw, 52px); } /* wide typefaces */
 .seams h2 { line-height: 1.5; margin: 0 0 -.42em; } .seams .go b { padding: 21px 36px 9px; } /* sits low in its line */
 .cafe h2 { font-size: clamp(52px, 6.2vw, 92px); line-height: .9; padding-bottom: .16em; } .cafe .go b { font-size: 32px; padding: 9px 38px 13px; } /* a small, thin one */
 .about p { max-width: 40ch; margin: 12px 0 22px; text-wrap: pretty; }
