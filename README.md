@@ -2,6 +2,10 @@
 
 The front page for my browser games: https://zeffirojoe.github.io/browser-games/
 
+- [Shuck It](https://zeffirojoe.github.io/shuck-it/) ([build](https://github.com/zeffirojoe/shuck-it))
+- [Making Biscuits](https://zeffirojoe.github.io/making-biscuits/) ([build](https://github.com/zeffirojoe/making-biscuits))
+- [Kitty Cafe](https://zeffirojoe.github.io/kitty-cafe/) ([build](https://github.com/zeffirojoe/kitty-cafe))
+- [All Wrapped Up](https://zeffirojoe.github.io/all-wrapped-up/) ([build](https://github.com/zeffirojoe/all-wrapped-up))
 - [Marmalade Bay](https://zeffirojoe.github.io/marmalade-bay/) ([build](https://github.com/zeffirojoe/marmalade-bay))
 - [Pore Decisions](https://zeffirojoe.github.io/pore-decisions/) ([build](https://github.com/zeffirojoe/pore-decisions))
 - [Moby Rinse](https://zeffirojoe.github.io/moby-rinse/) ([build](https://github.com/zeffirojoe/moby-rinse))
@@ -18,4 +22,4 @@ Each game is published from its own repo to its own GitHub Pages address, and th
 
 There is no build step. Pushing to `main` puts changes online.
 
-Fonts: Modak, Cherry Bomb One, Bagel Fat One, Bowlby One, Caprasimo, Bungee, Bricolage Grotesque, Shrikhand, Gabarito and DynaPuff, all under the SIL Open Font License (see `fonts/`).
+Fonts: Rammetto One, Titan One, Grand Hotel, Berkshire Swash, Modak, Cherry Bomb One, Bagel Fat One, Bowlby One, Caprasimo, Bungee, Bricolage Grotesque, Shrikhand, Gabarito and DynaPuff, all under the SIL Open Font License (see `fonts/`).
