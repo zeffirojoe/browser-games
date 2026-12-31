@@ -2,6 +2,7 @@
 
 The front page for my browser games: https://zeffirojoe.github.io/browser-games/
 
+- [Capy Hour](https://zeffirojoe.github.io/capy-hour/) ([build](https://github.com/zeffirojoe/capy-hour))
 - [Shuck It](https://zeffirojoe.github.io/shuck-it/) ([build](https://github.com/zeffirojoe/shuck-it))
 - [Making Biscuits](https://zeffirojoe.github.io/making-biscuits/) ([build](https://github.com/zeffirojoe/making-biscuits))
 - [Kitty Cafe](https://zeffirojoe.github.io/kitty-cafe/) ([build](https://github.com/zeffirojoe/kitty-cafe))
@@ -22,4 +23,4 @@ Each game is published from its own repo to its own GitHub Pages address, and th
 
 There is no build step. Pushing to `main` puts changes online.
 
-Fonts: Rammetto One, Titan One, Grand Hotel, Berkshire Swash, Modak, Cherry Bomb One, Bagel Fat One, Bowlby One, Caprasimo, Bungee, Bricolage Grotesque, Shrikhand, Gabarito and DynaPuff, all under the SIL Open Font License (see `fonts/`).
+Fonts: Darumadrop One, Rammetto One, Titan One, Grand Hotel, Berkshire Swash, Modak, Cherry Bomb One, Bagel Fat One, Bowlby One, Caprasimo, Bungee, Bricolage Grotesque, Shrikhand, Gabarito and DynaPuff, all under the SIL Open Font License (see `fonts/`).

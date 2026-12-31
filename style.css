@@ -11,10 +11,12 @@
 @font-face { font-family: 'DynaPuff'; src: url(fonts/dynapuff-latin-wght-normal.woff2) format('woff2'); font-weight: 400 700; font-display: swap; }
 @font-face { font-family: 'Gabarito'; src: url(fonts/gabarito-latin-wght-normal.woff2) format('woff2'); font-weight: 400 900; font-display: swap; }
 
+@font-face { font-family: 'Darumadrop One'; src: url(fonts/darumadrop-one-latin-400-normal.woff2) format('woff2'); font-display: swap; }
 @font-face { font-family: 'Bricolage Grotesque'; src: url(fonts/bricolage-grotesque-latin-standard-normal.woff2) format('woff2'); font-weight: 200 800; font-stretch: 75% 100%; font-display: swap; }
 @font-face { font-family: 'Shrikhand'; src: url(fonts/shrikhand-latin-400-normal.woff2) format('woff2'); font-display: swap; }
 
 /* Each game brings its own colours and lettering. */
+.capy { --bg: #ffd23f; --ink: #2a2320; --title: #0f4650; --btn: #c9402b; --btn-edge: #7f2212; --btn-ink: #fffdf6; --head: 'Darumadrop One'; --at: 50% 58%; }
 .shuck { --bg: #0e4c68; --ink: #e4f6fb; --title: #ffe2a6; --btn: #ff8a5c; --btn-edge: #a8431c; --btn-ink: #2b1206; --head: 'Rammetto One'; --at: 50% 41%; }
 .biscuits { --bg: #ffe7bd; --ink: #4a2f22; --title: #b5432c; --btn: #c4446a; --btn-edge: #842845; --btn-ink: #ffffff; --head: 'Titan One'; --at: 50% 64%; }
 .cafe { --bg: #1f5a50; --ink: #fdf1dc; --title: #ffd98a; --btn: #e2664f; --btn-edge: #8f2f1f; --btn-ink: #2a0f08; --head: 'Grand Hotel'; --at: 50% 44%; }
