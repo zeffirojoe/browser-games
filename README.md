@@ -2,6 +2,7 @@
 
 The front page for my browser games: https://zeffirojoe.github.io/browser-games/
 
+- [Seams Legit](https://zeffirojoe.github.io/seams-legit/) ([build](https://github.com/zeffirojoe/seams-legit))
 - [Slime of Your Life](https://zeffirojoe.github.io/slime-of-your-life/) ([build](https://github.com/zeffirojoe/slime-of-your-life))
 - [Insert Sport Here](https://zeffirojoe.github.io/insert-sport-here/) ([build](https://github.com/zeffirojoe/insert-sport-here))
 - [Capy Hour](https://zeffirojoe.github.io/capy-hour/) ([build](https://github.com/zeffirojoe/capy-hour))
@@ -25,4 +26,4 @@ Each game is published from its own repo to its own GitHub Pages address, and th
 
 There is no build step. Pushing to `main` puts changes online.
 
-Fonts: Chango, Sofia Sans Extra Condensed, Darumadrop One, Rammetto One, Titan One, Grand Hotel, Berkshire Swash, Modak, Cherry Bomb One, Bagel Fat One, Bowlby One, Caprasimo, Bungee, Bricolage Grotesque, Shrikhand, Gabarito and DynaPuff, all under the SIL Open Font License (see `fonts/`).
+Fonts: Borel, Chango, Sofia Sans Extra Condensed, Darumadrop One, Rammetto One, Titan One, Grand Hotel, Berkshire Swash, Modak, Cherry Bomb One, Bagel Fat One, Bowlby One, Caprasimo, Bungee, Bricolage Grotesque, Shrikhand, Gabarito and DynaPuff, all under the SIL Open Font License (see `fonts/`).
